@@ -1,0 +1,17 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  id: MyText
+  title: MyText
+  body: MyText
+  author: MyText
+  status: MyText
+  data: MyText
+
+two:
+  id: MyText
+  title: MyText
+  body: MyText
+  author: MyText
+  status: MyText
+  data: MyText
